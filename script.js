@@ -194,6 +194,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tools: ['Power BI'],
       image: 'assets/images/project6.png',
       badge: 'LIVE DASHBOARD',
+      githubUrl: 'https://github.com/mostafakaram893/cs-lab-campaign-sales-dashboard',
       demoUrl: 'https://app.powerbi.com/view?r=eyJrIjoiNDQyMzZiZmMtMDVmOC00YTlkLTgzMjMtODRkYTg1NTczZWJiIiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9',
       fullCaseStudy: {
         architecture: 'An interactive four-page Power BI report: Home, Overview, Revenue and Campaigns. All figures are illustrative; no company data or actual business results.'

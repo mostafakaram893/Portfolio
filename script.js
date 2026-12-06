@@ -73,6 +73,15 @@ document.addEventListener('DOMContentLoaded', () => {
         icon: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>`,
         subtitle: 'Automated Pipelines, Airflow, Missing Value Handling, Validation',
         exp: 'Pipeline Automation'
+      },
+      {
+        id: 'htmlcss',
+        name: 'HTML5 & CSS3',
+        level: 'Advanced',
+        progress: 85,
+        icon: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>`,
+        subtitle: 'Semantic HTML5, Responsive CSS3, Flexbox & Grid',
+        exp: 'Web Development'
       }
     ],
     business: [
@@ -277,7 +286,7 @@ businessObjective: 'Box Office Economics: Correlation between production budget 
       title: 'El Ezaby Supply Chain | Power BI',
       leadDesc: 'A self-initiated, four-page Power BI supply chain dashboard built on a 100-SKU practice dataset and styled in the El Ezaby brand. It tracks revenue, units sold, stock, average shipping cost and lead time, then breaks them down by city, transport mode, product type, inspection results and route, and closes with an insights page of findings and recommended actions. Practice data only; not real El Ezaby figures.',
       tools: ['Power BI', 'DAX'],
-      image: 'assets/images/1-project7.png',
+      image: 'assets/images/1-elezaby-overview.png',
       badge: 'LIVE DASHBOARD',
       githubUrl: '',
       demoUrl: 'https://app.powerbi.com/view?r=eyJrIjoiN2I3ZGYwNmQtMmQ4Mi00MWNhLWI4OTktNmI2YWUwYThiMjExIiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9&pageName=b1b6d1b3be99ad137152',

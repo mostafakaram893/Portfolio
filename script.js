@@ -229,18 +229,17 @@ document.addEventListener('DOMContentLoaded', () => {
       id: 'university-management-system',
       tags: ['Draw.io', 'SQL Server', 'T-SQL', 'Power BI'],
       title: ' University Management & Academic Analytics System',
-      leadDesc: 'An end-to-end relational database design, implementation, and business intelligence reporting project for an enterprise academic institution. This project covers conceptual data modeling (ERD), a normalized relational database schema (DDL & DML in T-SQL), and an executive 3-page interactive Power BI dashboard.',
-      businessObjective: 'Pinpoint exact lifecycle drop-off milestones before renewal expiration. Identify early friction patterns across feature adoption metrics.',
-      keyFindings: 'Decreased quarterly churn by 18% by isolating at-risk usage dips 60 days prior to contract renewal, pinpointing 4 friction touchpoints in onboarding.',
+      leadDesc: 'An end-to-end relational database design, implementation, and business intelligence reporting project for a university: conceptual data modeling (ERD in Draw.io), a 13-table normalized T-SQL schema, 12 analytical SQL queries, and an interactive 5-page Power BI report across three sections (academics, research and campus life).',
+      businessObjective: '1-Academic Performance & Grade Health: What are the total students, average grade, overall pass rate and the grade distribution (Excellent / Very Good / Good)?<br>2-Department & Faculty Load: Which departments show the strongest academic performance, and how many faculty and courses does each run (student-to-faculty ratio, faculty count per department)?<br>3-Course Difficulty & Trends: Which courses are the most challenging by average grade (minimum three enrollments), and how do grades trend by semester and academic year?<br>4-Research & Campus Life: How are research projects, student researchers and club memberships distributed, and how is the library used (titles, borrowings, outstanding items)?',
+      keyFindings: 'Overview: 130 total students, average grade 82.36, 115 courses, 110 research projects, 130 books borrowed.<br>Grade distribution: Very Good (B) 42.67%, Good (C) 29.33%, Excellent (A) 28%.<br>Academics: 150 course enrollments, 115 faculty, student-to-faculty ratio 1.10, pass rate 100%.<br>Top 10 challenging courses sit at 65-67 average grade (CS161, CS116, CS186, CS141, CS211, CS166, CS121, CS191, CS146, ECO203).<br>Research & campus life: 110 active research projects, 130 student researchers, 125 library book titles, 110 active campus clubs.<br>Library borrowing status: 130 borrowings split 65 / 65 (50% / 50%) returned vs outstanding.',
       tools:  ['Draw.io', 'SQL Server', 'T-SQL', 'Power BI'],
       image: 'assets/images/project2.PNG',
-      badge: 'PREDICTIVE MODEL',
+      badge: 'SQL + POWER BI',
       githubUrl: 'https://github.com/mostafakaram893/university-management-system',
       demoUrl: 'https://app.powerbi.com/view?r=eyJrIjoiYzQ4ZjQyNGUtYWI4MC00NGVmLTljOWQtNTQxODdhZjBlMTE1IiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9',
       fullCaseStudy: {
-        dataset: '850,000 anonymized SaaS user activity logs, session frequencies, and contract renewal timelines.',
-  architecture: 'Conceptual Modeling (ERD): Designed with Draw.io, establishing entity boundaries, cardinality constraints, and weak/identifying entity sets.<br>Relational Implementation (SQL Server): 13 normalized tables adhering to 3NF/BCNF standards with full referential integrity and domain constraints.<br>Business Intelligence & Reporting: Power BI Desktop (.pbix) report delivering academic, faculty, research, and campus resource insights.',
-        impactMetric3: '+24% Feature Engagement'
+        dataset: 'Synthetic university dataset generated in T-SQL: 130 students, 115 courses, 115 faculty, 150 course enrollments, 110 research projects, 130 book borrowings and 125 library titles across 13 normalized tables.',
+  architecture: 'Conceptual Modeling (ERD): Designed with Draw.io, establishing entity boundaries, cardinality constraints, and weak/identifying entity sets.<br>Relational Implementation (SQL Server): 13 normalized tables adhering to 3NF/BCNF standards with full referential integrity and domain constraints.<br>Analytical Layer: 12 T-SQL queries covering department averages, top students, challenging courses, grade trends, faculty load, research activity, club participation, library usage, overdue items and expiring IDs.<br>Business Intelligence & Reporting: Power BI Desktop (.pbix) report with Overview, Academics & Faculty, Research & Campus Life, Library and Clubs views.'
       }
     },
 
@@ -265,19 +264,18 @@ businessObjective: 'Lead Status Breakdown (Donut/Pie Chart): Real-time segmentat
     {
       id: 'IMDb Movie Database & Box Office Analytics Dashboard',
       tags: ['POWER BI', 'DAX', 'Power Query (ETL)'],
-      title: 'IMDb Movie Database & Box Office Analytics Dashboard',
-      leadDesc: 'An interactive Power BI business intelligence dashboard providing deep exploratory data analysis on the global film industry using the IMDb Movie Database. The project investigates box office gross revenues, production budgets, audience IMDb scores, and social media engagement metrics across actors and directors.',
-businessObjective: 'Box Office Economics: Correlation between production budget and global gross revenue, identifying the most profitable genres (Action, Adventure, Comedy).<br>Critical & Audience Reception: Distribution of IMDb scores across content ratings (PG, PG-13, R, G) and release decades.<br>Talent & Star Power Impact: Analysis of lead actor and director social engagement (Facebook likes) against movie commercial success.<br>Trend & Historical Analysis: Longitudinal analysis of film releases, durations, and revenue trends from classic cinema to modern releases.',
-    keyFindings: 'Total Leads: Aggregate volume of incoming marketing leads across all active channels.<br>Total Converted: Number of successfully converted paying clients.<br>Conversion Rate (%): Lead-to-customer conversion efficiency.<br>Cost Per Lead (CPL): Marketing acquisition spend efficiency per acquired lead.<br>Total Budget: Total capital allocated across social advertising campaigns.',
+      title: 'IMDb Top 250 Movies Analytics Dashboard',
+      leadDesc: 'An interactive two-page Power BI dashboard built on the IMDb Top 250 movies list: 250 top-rated titles with rating, vote count, runtime, content rating, genre and release year, cleaned and modeled in Power Query. It explores audience ratings, vote volume, runtimes, content ratings and release trends from the 1920s to the 2020s.',
+businessObjective: '1-Rating vs Runtime: Does a longer runtime help or hurt an IMDb rating, and how tightly do Top 250 ratings cluster?<br>2-Vote Volume by Content Rating: How is total audience vote volume split across content ratings (A, UA, U, R and others)?<br>3-Decade Trends: Which decades contribute the most titles to the Top 250, and how do average votes and average rating move by decade?<br>4-Per-Title Comparison: How does each title sit on votes versus rating, coloured by release decade, with a decade slicer filtering the whole report?',
+    keyFindings: 'The 250 titles span 168M total audience votes, with an average rating of 8.31 and an average runtime of 129 minutes.<br>A-rated titles draw the largest vote volume (65M), ahead of UA (45M) and U (43M); R-rated titles account for 6M votes.<br>The 1990s and 2000s contribute the most titles to the list, and average votes per movie peak around the same decades.<br>Ratings cluster tightly between 8.0 and 9.0 regardless of runtime: very long runtimes do not hurt ratings.',
       tools: ['POWER BI', 'DAX', 'Power Query (ETL)'],
       image: 'assets/images/project4.png',
       badge: 'LIVE DASHBOARD',
       githubUrl: 'https://github.com/mostafakaram893/imdb-movie-analytics',
       demoUrl: 'https://app.powerbi.com/view?r=eyJrIjoiMGEwNTk4NTAtMzY5Mi00NjNmLWExZjAtNjIwN2FiYjIyYzIxIiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9',
       fullCaseStudy: {
-      architecture: 'Business Intelligence: Microsoft Power BI Desktop<br>ETL & Data Cleaning: Power Query (missing value imputation, data type formatting, column splitting)<br>Calculations: DAX (Data Analysis Expressions) for dynamic aggregations and KPI indicators',
-        impactMetric2: '-95% Reporting Cycle Time',
-        impactMetric3: '100% Audit Compliance'
+        dataset: 'IMDb Top 250 movies: 250 titles with rating, vote count, runtime, content rating, genre and release year.',
+        architecture: 'Business Intelligence: Microsoft Power BI Desktop<br>ETL & Data Cleaning: Power Query (missing value handling, data type formatting, column splitting)<br>Calculations: DAX for the KPI cards and the decade / content-rating aggregations'
       }
     },
     {

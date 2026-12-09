@@ -178,6 +178,20 @@ document.addEventListener('DOMContentLoaded', () => {
   // Projects / Analytical Case Studies Data
   const projectsData = [
     {
+      id: 'vodafone-customer-churn-power-bi',
+      tags: ['POWER BI', 'PRACTICE DATASET', 'CUSTOMER ANALYTICS'],
+      title: 'Vodafone Customer Churn | Power BI',
+      leadDesc: 'A self-initiated, four-page Power BI customer churn dashboard built on a 7,043-customer telecom practice dataset and styled in the Vodafone red brand identity. It covers the churn rate and the yearly revenue lost with it, the services, contracts and payment habits that separate leavers from stayers, a deep dive into tenure and support tickets, and closes with an insights page. Practice data only; not real Vodafone customer figures.',
+      tools: ['Power BI', 'Power Query', 'DAX', 'HTML5 & CSS3'],
+      image: 'assets/images/vodafone-overview.png',
+      badge: 'LIVE DASHBOARD',
+      githubUrl: 'https://github.com/mostafakaram893/vodafone-customer-churn-dashboard',
+      demoUrl: 'https://app.powerbi.com/view?r=eyJrIjoiMjlmOGQ4ZWUtYWI2YS00NjM2LTkyZGMtM2FmNGJlZjFhZjZkIiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9',
+      fullCaseStudy: {
+        architecture: 'Power BI report over a 7,043-customer telecom practice dataset: four pages (Overview, Churn drivers, Deep dive, Insights) covering churn rate, lost yearly revenue, tech tickets, contract length, subscribed services and payment method.'
+      }
+    },
+    {
       id: 'retail-sales-performance-dashboard',
       tags: ['POWER BI', 'DAX', 'HTML5 & CSS3', 'SVG', 'PRACTICE DATASET'],
       title: 'Retail Sales & Performance Dashboard | Power BI',
@@ -283,10 +297,10 @@ businessObjective: '1-Rating vs Runtime: Does a longer runtime help or hurt an I
       tags: ['POWER BI', 'PRACTICE DATASET', 'SUPPLY CHAIN'],
       title: 'El Ezaby Supply Chain | Power BI',
       leadDesc: 'A self-initiated, four-page Power BI supply chain dashboard built on a 100-SKU practice dataset and styled in the El Ezaby brand. It tracks revenue, units sold, stock, average shipping cost and lead time, then breaks them down by city, transport mode, product type, inspection results and route, and closes with an insights page of findings and recommended actions. Practice data only; not real El Ezaby figures.',
-      tools: ['Power BI', 'DAX'],
+      tools: ['Power BI', 'Power Query', 'DAX', 'HTML5 & CSS3'],
       image: 'assets/images/1-elezaby-overview.png',
       badge: 'LIVE DASHBOARD',
-      githubUrl: '',
+      githubUrl: 'https://github.com/mostafakaram893/el-ezaby-supply-chain-dashboard',
       demoUrl: 'https://app.powerbi.com/view?r=eyJrIjoiN2I3ZGYwNmQtMmQ4Mi00MWNhLWI4OTktNmI2YWUwYThiMjExIiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9&pageName=b1b6d1b3be99ad137152',
       fullCaseStudy: {
         architecture: 'Power BI report over a 100-SKU practice supply chain dataset: four pages (Overview, Sales & Locations, Quality & Shipping, Insights) covering revenue, units, stock, shipping cost and lead time.'

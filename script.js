@@ -163,15 +163,16 @@ document.addEventListener('DOMContentLoaded', () => {
   // Certifications Data
   const certificationsData = [
     {
-      id: 'google-analytics',
-      issuer: 'Route',
+      id: 'route-data-analysis-diploma',
+      issuer: 'Route Academy',
       badgeClass: 'Route',
-      title: 'Data Analysis Diploma Certificate',
-      date: '   May 2026 • In Progress',
-      skills: ['Python', 'Machine Learning', 'Statistical Analysis', 'Predictive Modeling'],
-      desc: 'Comprehensive training in end-to-end data pipelines, regression models, statistical hypothesis testing, and production Python scripts for predictive.',
-      image: './assets/images/Data Analysis Diploma Certificate.png',
-      verifyUrl: ''
+      title: 'Data Analysis Diploma',
+      date: 'May 2026 – Dec 2026 • Completed',
+      skills: ['Excel', 'SQL', 'Power BI', 'Python', 'Power Automate'],
+      desc: 'Seven-month diploma in data analysis. Excel and SQL for preparing data, Power BI with DAX and data modelling for reporting, Python for analysis, and Power Automate for reporting workflows. Finished with a portfolio of Power BI dashboards built end to end.',
+      image: './assets/images/route-data-analysis-diploma.jpg',
+      credentialId: 'RT-2026-K8F9HJ',
+      verifyUrl: 'https://routeeg.com/verify/-4IRYfe6b_7ZLlF-_RwjAg'
     },
   ];
 
@@ -681,7 +682,7 @@ businessObjective: '1-Rating vs Runtime: Does a longer runtime help or hurt an I
     document.getElementById('modalCertImg').alt = cert.title;
     document.getElementById('modalCertIssuer').textContent = cert.issuer;
     document.getElementById('certModalTitle').textContent = cert.title;
-    document.getElementById('modalCertDate').textContent = cert.date;
+    document.getElementById('modalCertDate').textContent = cert.credentialId ? `${cert.date} · ID ${cert.credentialId}` : cert.date;
     document.getElementById('modalCertDesc').textContent = cert.desc;
     const verifyLink = document.getElementById('modalCertVerifyLink');
     if (cert.verifyUrl) { verifyLink.href = cert.verifyUrl; verifyLink.style.display = ''; } else { verifyLink.style.display = 'none'; }
